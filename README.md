@@ -1,22 +1,25 @@
-# Cross-Network Explorer
+# Cross-Network Explorer — Research revision 03
 The Autonomous Archive — Ali Hart. Research snapshot: 25 December 2026.
 
-## Publish on GitHub Pages
-For a new repository, upload the contents of this folder (not the ZIP itself) to its root. Enable Pages from the main branch / root. For an existing project, upload this entire folder as `combined-network/` and optionally add a link to `combined-network/index.html` in its homepage. No build, API key, CDN, or dependencies are required. Open index.html locally to preview.
+## Publishing
+Upload the contents of this ZIP (not the ZIP itself) to the repository root and use GitHub Pages from the main branch/root. The site works locally by opening index.html. No dependency, CDN, build step or API key is required.
 
-- index.html — explorer interface
-- style.css — responsive design
-- app.js — search, node selection, evidence inspector, SVG zoom/pan and shortest paths
-- network-data.js — full imported graphs plus separately researched bridges
-- cross-network-evidence.csv — new bridge register, including date, classification and primary/public-source URLs
+- index.html, style.css, app.js — three-network interactive explorer
+- network-data.js — preserved Shupe/contractor datasets and new Epstein name index/source records
+- cross-network-evidence.csv — 37 cross-network evidence records with endpoint network labels
+- epstein-name-index.csv — complete 305-entry transcription of the DOJ Section 3 list
+- epstein-record-evidence.csv — 19 separately classified, source-specific Epstein records
 
-## Evidence rules
-217 published Shupe entities and 3,539 archive relationship records, plus 65 contractor entities and 77 contractor records, were imported from the saved project ZIPs. No exact normalized display-name overlap was detected. Thirty-four cross-network relationship records were documented or contextualized through public sources, including 17 additions in Expansion 02. Twenty-seven record documented relationships or interactions (including litigation, court adjudication, correspondence and employee appearances); seven record policy targeting or public criticism. These are records, not distinct events or evidence of coordination. The 34 records connect 26 distinct entities across the original graphs. The graph retains original archive page citations, links to contractor sources, and separates the two datasets. Shupe archive references are not independently re-audited; withheld candidate names remain excluded. Alias email addresses are not imported. The bridge claims are limited to the source event or relationship, not proof of involvement in the other research area. Never infer coordination, culpability, membership or endorsement from graph proximity. Dates/statuses reflect source claims at the time. Corporate divisions and affiliates are qualified in notes.
+## Scope and counts
+217 Shupe nodes, 65 contractor nodes, 305 name-index entries and four official Epstein source-record nodes (591 nodes total). The original records remain 3,539 Shupe and 77 contractor. Cross-network evidence records total 37 (34 prior, three new). The Epstein layer has 305 index inclusion records and 19 additional evidence records. Overall 3,977 records, of which 305 are index-inclusion records. Counts refer to records and source entries, not unique individuals or allegations. Potential duplicates or ambiguous spellings are kept rather than silently merged.
 
-The shortest path feature uses an undirected traversal of the selected relationship categories and represents a chain of evidence records, not a causal chain. Shared-page co-occurrences are excluded by default, and contextual policy edges may be disabled. Use the documented-only filter to avoid archive header and weak-reference paths.
+## Epstein index methodology
+Source: DOJ's February 14, 2026 EFTA Section 3 report to Congress, pages 4–6:
+https://www.justice.gov/opa/media/1434856/dl#page=4
 
-## Expansion 02 · 25 December 2026
-New bridge themes: governance/procurement (11 total); litigation/adjudication (9); civil-rights correspondence/records (5); public events/policy (9). New links cover DOJ oversight of CACI, Management & Training and Wellpath; State Department/CBP administrative roles; Federalist Society participation by a Palantir employee; Supreme Court adjudication involving GEO; SPLC litigation involving ICE, DHS and CoreCivic; HRC, Lambda Legal and NCTE correspondence or records requests; ACLU criticism concerning Securus and LexisNexis; and Heritage's CBP proposal. All additions have explicit source URLs and claim-level limits. The inherited graphs and original 17 bridge records have not been independently re-audited. The research batch and theme filters apply to cross-network edges only.
+All 305 entries in the rendered list have been transcribed, retaining printed source spelling and PDF-page locators. The DOJ report explicitly says that names may appear in materials unrelated to Epstein or Maxwell, including press reporting. This list is not the black book, a passenger list, a client list, or evidence of personal contact, affiliation, misconduct or culpability. Source text has not been individually traced to each underlying mention. Potential duplicates (including the George Bush variants) are retained; ambiguous OCR spellings/name order are explicitly qualified. The redacted black book is a separate source, accessible from the site but not conflated with this index. No private contact fields or victim identifiers from underlying documents are extracted.
 
-## Totals
-282 imported entities; 3,650 total relationship records (3,539 Shupe + 77 contractor + 34 cross-network). No new entity is asserted, merged or identified from alias similarity. Shared source documents may create multiple relationship records.
+Separate official records support the document-specific context of the estate schedules/manifests, congressional interview index, Maxwell jury verdict, and Senate Finance ranking member's reported findings on Leon Black. The Peter Thiel bridge is an identity/name overlap; DOJ and CBP bridges are institutional provenance, not private contact. A schedule is not proof of attendance, and a congressional interview is not evidence of culpability. Identity links are distinct from interactions. Names are attached to source nodes, not directly to Jeffrey Epstein based only on inclusion. Index and contextual edges cannot be used in shortest-path traversal. The Epstein index map is paginated and searchable; the complete set is always available in the CSV.
+
+## Earlier research
+Original archive data and Expansion 01/02 bridge records preserved; no independent re-audit was performed. Cross-network relationships include procurement/oversight, litigation, correspondence, events, public criticism, document provenance and identity. The graph is not a causal analysis or evidence of coordination. No exact normalized display-name match was found between the original two datasets. Shared-page links excluded by default.
